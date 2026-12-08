@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box{
+            transition-property: color, 
+            background-color,width; 
+            transition-duration: 5s;
+            transition-delay: 3s;
+            transition-timing-function: ease-in;
+            color: #c91010;
+            background-color: rgb(13, 19, 132); width: 3em;
+        }
+        .box1:hover {color: 
+            #0da52e;
+            background-color: rgb(26, 134, 134);
+            width: 3.6em;
+        }
+        body{
+            margin: 0;
+            background-color: cyan; display: flex;
+            justify-content: center; align-items: center;
+            height: 100vh;
+        }
+        .container{
+            width: 300px;
+            height: 300px;
+            position: relative;
+        }
+        .ball {
+            width: 50px; height: 50px;
+            background-color: brown;
+            border-radius: 50%;
+            position: absolute;
+            bottom: 0; left: 125px; 
+            animation: bounce 1s infinite ease-in-out;
+        }
+        @keyframes bounce {
+            0% {
+                bottom: 0;
+            }
+
+            50% {
+                bottom: 200px;
+            }
+
+            100% {
+                bottom: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- <div class="box">be positive</div><br>
+    <div class="box1">be positive</div> -->
+    <div class="container">
+    <div class="ball"></div>
+    </div>
+</body>
+</html>

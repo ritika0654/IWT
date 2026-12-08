@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Responsive navigation</title>
+    <style>
+        .navbar { display: flex; background-color: navy;}
+        .navbar a {color: white; padding: 15px; text-decoration: none;}
+
+    @media (max-width: 600px){
+        .navbar { flex-direction: column;}
+    }
+        h1 {font-size: 40px; text-align: center;}
+        p {font-size: 20px;}
+
+    @media (max-width: 600px){
+        h1 {font-size: 25px;}
+        p {font-size: 16px;}
+    }
+    </style>
+</head>
+<body>
+    <picture>
+    <source srcset="https://images.pexels.com/photos/236047/pexels-photo-236047.jpeg?cs=srgb&dl=clouds-cloudy-countryside-236047.jpg&fm=jpg" media="(max-width: 600px)">
+    <source srcset="https://tse4.mm.bing.net/th/id/OIP.ayACpdslq2Oq9hSUQnfMWQHaF1?r=0&w=3314&h=2610&rs=1&pid=ImgDetMain&o=7&rm=3" media="(max-width: 1500px)">
+    <img src="https://images.pexels.com/photos/236047/pexels-photo-236047.jpeg?cs=srgb&dl=clouds-cloudy-countryside-236047.jpg&fm=jpg" alt="Flowers">
+    </picture>
+    <div class="navbar">
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Services</a>
+        <a href="#">Contact</a>
+    </div>
+</body>
+</html>;

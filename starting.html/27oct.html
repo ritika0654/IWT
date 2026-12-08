@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            display:flex;
+            background-color:lightgrey;
+            flex-direction: row;    /*column,column-reverse,row,row-reverse teeno alag alg use krna */
+        justify-content: center;
+        flex-wrap:wrap-reverse;
+        align-items:center ;
+        align-content:space-between;
+    }
+        .box{
+            background-color:palevioletred;
+            color:lavender;
+            padding:20px;
+            margin:10px;
+        }
+    
+    
+    </style>
+</head>
+<body>
+    HTML
+    <div class="container">
+        <div class="box">Box 1</div>
+        <div class="box" style="flex-grow: 103;">Box 2</div>
+        <div class="box">Box 3</div>
+        <div class="box">Box 4</div>
+        <div class="box">Box 5</div>
+        <div class="box">Box 6</div>
+        <div class="box">Box 7</div>
+        <div class="box">Box 8</div>
+        <div class="box">Box 9</div>
+        <div class="box">Box 10</div>
+        <div class="box">Box 11</div>
+  
+    <div class="flex-container">
+        <div style="order:3">1</div>
+        <div style="order:2">2</div>
+        <div style="order:4">3</div>
+        <div style="order:1">4</div>
+    </div>
+</body>
+</html>
